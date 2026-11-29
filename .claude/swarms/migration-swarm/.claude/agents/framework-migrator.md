@@ -274,7 +274,7 @@ app.get('/protected', passport.authenticate('jwt'), (req, res) => {
 
 // Fastify + JWT
 fastify.register(require('@fastify/jwt'), {
-    secret: 'supersecret'
+    secret: 'EXAMPLE_FAKE_SECRET'
 });
 
 fastify.decorate('authenticate', async function(request, reply) {

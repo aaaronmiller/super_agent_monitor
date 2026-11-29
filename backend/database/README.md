@@ -37,7 +37,7 @@ bun run db:migrate:rollback
 
 ### Environment Variables
 ```bash
-DATABASE_URL=postgresql://user:password@localhost:5432/super_agent_monitor
+DATABASE_URL=postgresql://example_user:EXAMPLE_FAKE_DB_PASSWORD@localhost:5432/super_agent_monitor
 OPENAI_API_KEY=sk-...  # Required for RAG memory embeddings
 ```
 

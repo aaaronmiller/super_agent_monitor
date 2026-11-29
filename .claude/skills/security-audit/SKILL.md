@@ -177,7 +177,7 @@ app.use((err, req, res, next) => {
 // ❌ Bad: Using default credentials
 const db = new Database({
   user: 'admin',
-  password: 'admin123'
+  password: 'EXAMPLE_FAKE_ADMIN_PASSWORD'
 })
 
 // ✅ Good: Use environment variables
