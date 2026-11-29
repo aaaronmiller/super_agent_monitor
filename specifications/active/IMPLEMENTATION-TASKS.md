@@ -195,7 +195,7 @@ Tasks are organized by:
       image: postgres:16
       environment:
         POSTGRES_DB: super_agent_monitor
-        POSTGRES_PASSWORD: dev_password
+        POSTGRES_PASSWORD: EXAMPLE_FAKE_DB_PASSWORD
       ports:
         - "5432:5432"
       volumes:
@@ -206,7 +206,7 @@ Tasks are organized by:
       ports:
         - "3000:3000"
       environment:
-        DATABASE_URL: postgresql://postgres:dev_password@postgres:5432/super_agent_monitor
+        DATABASE_URL: postgresql://postgres:EXAMPLE_FAKE_DB_PASSWORD@postgres:5432/super_agent_monitor
       depends_on:
         - postgres
 
@@ -269,7 +269,7 @@ Tasks are organized by:
 - [ ] **0.5.4** Create environment variable templates
   - **File**: `.env.example`
   ```
-  DATABASE_URL=postgresql://postgres:password@localhost:5432/super_agent_monitor
+  DATABASE_URL=postgresql://postgres:EXAMPLE_FAKE_DB_PASSWORD@localhost:5432/super_agent_monitor
   ANTHROPIC_API_KEY=sk-ant-...
   OPENAI_API_KEY=sk-...
   CLAUDE_CODE_PROXY_URL=http://localhost:8082

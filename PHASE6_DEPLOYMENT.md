@@ -99,7 +99,7 @@ WEBHOOK_SECRET=your-generated-webhook-secret-here
 REDIS_PASSWORD=your-generated-redis-password-here
 
 # Database (if using external)
-DATABASE_URL=postgresql://user:password@host:5432/ironclad
+DATABASE_URL=postgresql://example_user:EXAMPLE_FAKE_DB_PASSWORD@host:5432/ironclad
 
 # URLs for production
 PUBLIC_API_URL=https://api.yourdomain.com
@@ -613,7 +613,7 @@ SLACK_WEBHOOK_URL=https://hooks.slack.com/services/YOUR/WEBHOOK
 
 # Email service (SendGrid)
 SENDGRID_API_KEY=your-sendgrid-key
-SENDGRID_FROM=alerts@yourdomain.com
+SENDGRID_FROM=alerts@example.com
 
 # Monitoring (Datadog)
 DD_API_KEY=your-datadog-key

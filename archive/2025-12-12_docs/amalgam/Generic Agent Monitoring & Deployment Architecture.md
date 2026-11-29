@@ -1508,7 +1508,7 @@ async function executeRecovery(
     },
     "recovery": {
       "auto_restart": false,
-      "notification_email": "ops@yourcompany.com"
+      "notification_email": "ops@example.com"
     }
   },
   
